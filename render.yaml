@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: dashboard-bot
+    runtime: python
+    buildCommand: ""
+    startCommand: python main.py
